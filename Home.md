@@ -1,6 +1,6 @@
 # Welcome to the NR community calls!
 
-The NR community call is a monthly meeting to foster exchange between NR groups and codes. Here's the idea:
+The NR community call is a monthly meeting to foster exchange between numerical-relativity groups and codes. Here's the idea:
 
 - We meet **every first Thursday of the month** at **2pm Eastern time** (tentatively, this will probably change once we schedule the first meeting) in this virtual room: https://mpi-aei.zoom.us/j/98949704345
 - The call is open to the extended numerical-relativity community. If your research is related to numerical relativity, feel free to reach out and join. Currently participating groups/collaborations: (will be listed here)
