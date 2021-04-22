@@ -1,0 +1,30 @@
+# Welcome to the NR community calls!
+
+The NR community call is a monthly meeting to foster exchange between NR groups and codes. Here's the idea:
+
+- We meet **every first Thursday of the month** at **2pm Eastern time** (tentatively, this will probably change once we schedule the first meeting) in this virtual room: https://mpi-aei.zoom.us/j/98949704345
+- The call is open to the extended numerical-relativity community. If your research is related to numerical relativity, feel free to reach out and join. Currently participating groups/collaborations: (will be listed here)
+- At every call we have two speakers from different groups give brief (10-15min) talks on a subsystem of the numerical-relativity code that they are working with (e.g. the apparent-horizon finder, wave extraction, parallelization, GRMHD scheme, ...), presenting what works well and what they are struggling with. The talks are followed by 15min of discussion.
+- The speakers are preferable early-career researchers.
+
+These are the rules for the talks:
+
+- Introduce yourself, your collaborators (names and institutions) and your code. The first slide should have your contact information and a link to further information on the code (e.g. a paper or website).
+- Split your talk roughly in half between what works well and what are you are struggling with.
+- Aim for 10-15 minutes.
+- Aim your talk at a first-year graduate student.
+- If you are comfortable sharing your slides publicly, post them in the [Discussions](https://github.com/sxs-collaboration/nr-community-call/discussions/categories/talks) section before or after your talk.
+
+For questions, please contact one of the organizers:
+
+- Nils Fischer (nils.fischer@aei.mpg.de)
+
+## Schedule
+
+(The NR community call is currently in the planning phase. We haven't scheduled a first meeting yet.)
+
+| Date                 | First speaker (name + institution)  | Second speaker (name + institution) |
+| -------------------- | ----------------------------------- | ----------------------------------- |
+| May 6, 2021          |                                     |                                     |
+| June 3, 2021         |                                     |                                     |
+| ...                  |                                     |                                     |
