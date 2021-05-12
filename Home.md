@@ -3,7 +3,7 @@
 The NR community call is a monthly meeting to foster exchange between numerical-relativity groups and codes. Here's the idea:
 
 - We meet **every first Monday of the month** at **noon Eastern time** (9am LA / usually 6pm Berlin) in this virtual room: https://mpi-aei.zoom.us/j/98949704345
-- The call is open to the extended numerical-relativity community. If your research is related to numerical relativity, feel free to reach out and join. Currently participating groups/collaborations: (will be listed here)
+- The call is open to the extended numerical-relativity community. Please [subscribe to the mailing list](https://groups.google.com/u/1/a/black-holes.org/g/nr-community-call/) for a monthly reminder. Currently participating groups/collaborations: (will be listed here)
 - At every call we have two speakers from different groups give brief (10-15min) talks on a subsystem of the numerical-relativity code that they are working with (e.g. the apparent-horizon finder, wave extraction, parallelization, GRMHD scheme, ...), presenting what works well and what they are struggling with. The talks are followed by 15min of discussion.
 - The speakers are preferably early-career researchers.
 
