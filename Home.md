@@ -18,6 +18,7 @@ These are the rules for the talks:
 For questions, please contact one of the organizers:
 
 - Nils Fischer (nils.fischer@aei.mpg.de)
+- Maria (Masha) Okounkova (mokounkova@black-holes.org)
 
 ## Schedule
 
