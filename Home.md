@@ -21,7 +21,7 @@ For questions, please contact one of the organizers:
 
 ## Schedule
 
-| Date                 | First speaker (name + institution)  | Second speaker (name + institution) |
+| Date                 | First speaker                       | Second speaker                      |
 | -------------------- | ----------------------------------- | ----------------------------------- |
 | Jun 7, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Jul 5, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
