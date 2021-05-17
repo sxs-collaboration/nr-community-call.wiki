@@ -13,7 +13,7 @@ These are the rules for the talks:
 - Split your talk roughly in half between what works well and what are you are struggling with.
 - Aim for 10-15 minutes.
 - Aim your talk at a first-year graduate student.
-- If you are comfortable sharing your slides publicly, post them in the [Discussions](https://github.com/sxs-collaboration/nr-community-call/discussions/categories/talks) section before or after your talk.
+- If you are comfortable sharing your slides publicly, post them in the [Discussions](https://github.com/sxs-collaboration/nr-community-call/discussions/categories/talks) section or [on Slack](https://generalrelativity.slack.com/archives/C021LLTLK37) before or after your talk.
 
 For questions, please contact one of the organizers:
 
@@ -21,9 +21,14 @@ For questions, please contact one of the organizers:
 
 ## Schedule
 
-(The NR community call is currently in the planning phase. We haven't scheduled a first meeting yet.)
-
 | Date                 | First speaker (name + institution)  | Second speaker (name + institution) |
 | -------------------- | ----------------------------------- | ----------------------------------- |
-| June 7, 2021         |                                     |                                     |
-| ...                  |                                     |                                     |
+| Jun 7, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Jul 5, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Aug 2, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Sep 6, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Oct 4, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Nov 1, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Dec 6, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+
+[1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
