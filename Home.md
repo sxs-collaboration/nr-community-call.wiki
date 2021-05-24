@@ -12,7 +12,7 @@ These are the rules for the talks:
 - Introduce yourself, your collaborators (names and institutions) and your code. The first slide should have your contact information and a link to further information on the code (e.g. a paper or website).
 - Split your talk roughly in half between what works well and what are you are struggling with.
 - Aim for 10-15 minutes.
-- Aim your talk at a first-year graduate student.
+- Aim your talk at a first-year graduate student in numerical relativity.
 - If you are comfortable sharing your slides publicly, post them in the [Discussions](https://github.com/sxs-collaboration/nr-community-call/discussions/categories/talks) section or [on Slack](https://generalrelativity.slack.com/archives/C021LLTLK37) before or after your talk.
 
 For questions, please contact one of the organizers:
