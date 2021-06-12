@@ -26,7 +26,7 @@ For questions, please contact one of the organizers:
 | -------------------- | ----------------------------------- | ----------------------------------- |
 | Jun 7, 2021          | Harald Pfeiffer (AEI / SXS)         | Aviral Prakash (PSU / WhiskyTHC)    |
 | Jul 5, 2021          | Thomas Helfer (JHU / GRChombo)      | Miguel Gracia (UT Austin / Maya)    |
-| Aug 2, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Aug 2, 2021          | James Healy (RIT / LazEv)           | [Reserve this slot][1]              |
 | Sep 6, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Oct 4, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Nov 1, 2021          | [Reserve this slot][1]              | [Reserve this slot][1]              |
