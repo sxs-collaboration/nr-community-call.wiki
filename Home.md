@@ -27,11 +27,11 @@ For questions, please contact one of the organizers:
 | Jun 7, 2021           | Harald Pfeiffer (AEI / SXS)         | Aviral Prakash (PSU / WhiskyTHC)    |
 | Jul 5, 2021           | Thomas Helfer (JHU / GRChombo)      | Miguel Gracia (UT Austin / Maya)    |
 | Aug 2, 2021           | James Healy (RIT / LazEv)           | Elias Most (Princeton / FIL)        |
-| Sep 6, 2021 <sup>1</sup> | Vivek Chaurasia (Stockholm / BAM)   | [Reserve this slot][1]              |
-| Oct 4, 2021           | Erik Schnetter (Perimeter / ET)     | [Reserve this slot][1]              |
-| Nov 1, 2021           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Sep <s>6</s> 13, 2021 <sup>1</sup> | Keefe Mitman (Caltech / SXS) | Micaela Oertel (Meudon / CompOSE) |
+| Oct 4, 2021           | Erik Schnetter (Perimeter / ETK)    | Giuseppe Ficarra (King's College London / Canuda ETK) |
+| Nov 1, 2021           | Vivek Chaurasia (Stockholm / BAM)   | [Reserve this slot][1]              |
 | Dec 6, 2021           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 
-<sup>1</sup>Sep 6, 2021 is a public holiday in the US, so we will probably postpone the call.
+<sup>1</sup>Sep 6, 2021 is a public holiday in the US, so we postpone the call to Sep 13.
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
