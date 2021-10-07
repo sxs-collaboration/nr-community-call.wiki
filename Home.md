@@ -27,9 +27,10 @@ For questions, please contact one of the organizers:
 | Jun 7, 2021           | Harald Pfeiffer (AEI / SXS)         | Aviral Prakash (PSU / WhiskyTHC)    |
 | Jul 5, 2021           | Thomas Helfer (JHU / GRChombo)      | Miguel Gracia (UT Austin / Maya)    |
 | Aug 2, 2021           | James Healy (RIT / LazEv)           | Elias Most (Princeton / FIL)        |
-| Sep 13, 2021          | Keefe Mitman (Caltech / SXS) | Micaela Oertel (Meudon / CompOSE) |
+| Sep 13, 2021          | Keefe Mitman (Caltech / SXS)        | Micaela Oertel (Meudon / CompOSE)   |
 | Oct 4, 2021           | Erik Schnetter (Perimeter / ETK)    | Giuseppe Ficarra (King's College London / Canuda ETK) |
 | Nov 1, 2021           | Vivek Chaurasia (Stockholm / BAM)   | Alireza Rashti (FAU / Elliptica)    |
 | Dec 6, 2021           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| _Holiday_             |                                     |                                     |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
