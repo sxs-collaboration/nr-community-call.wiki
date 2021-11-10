@@ -32,5 +32,6 @@ For questions, please contact one of the organizers:
 | Nov 1, 2021           | Vivek Chaurasia (Stockholm / BAM)   | Alireza Rashti (FAU / Elliptica)    |
 | Dec 6, 2021           | Patrick Cheong (CUHK / Gmunu)       | Peter Hammond (Southampton / ETK)   |
 | _Holiday_             |                                     |                                     |
+| Feb 7, 2022           | Tousif Islam (UMass Dartmouth / SXS) | [Reserve this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
