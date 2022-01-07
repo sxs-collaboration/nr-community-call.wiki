@@ -34,5 +34,8 @@ For questions, please contact one of the organizers:
 | _Holiday_             |                                     |                                     |
 | Feb 7, 2022           | Tousif Islam (UMass Dartmouth / SXS) | [Reserve this slot][1]             |
 | Mar 7, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Apr 4, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| May 2, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Jun 6, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
