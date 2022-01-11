@@ -36,7 +36,6 @@ For questions, please contact one of the organizers:
 | Mar 7, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Apr 4, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | May 2, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
-| Jun 6, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
-| Jul 2, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | [Reserve this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
