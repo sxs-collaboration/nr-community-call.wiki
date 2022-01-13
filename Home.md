@@ -33,7 +33,7 @@ For questions, please contact one of the organizers:
 | Dec 6, 2021           | Patrick Cheong (CUHK / Gmunu)       | Peter Hammond (Southampton / ETK)   |
 | _Holiday_             |                                     |                                     |
 | Feb 7, 2022           | Erik Schnetter (Perimeter / Spack)  | Tousif Islam (UMass Dartmouth / SXS) |
-| Mar 7, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Mar 7, 2022           | Boris Daszuta (FSU Jena / GR-Athena++) | [Reserve this slot][1]              |
 | Apr 4, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | May 2, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | [Reserve this slot][1]              |
