@@ -4,7 +4,7 @@ We are planning to host a two-week summer school + workshop for PhD students and
 - Location: **ICERM / Brown University**
 - Application for stipends: _available soon_
 
-Preliminary program:
+## Preliminary program:
 
 - Intro to NR (1.5 days)
 - Advanced NR (1.5 days)
@@ -16,11 +16,11 @@ Preliminary program:
 - NR community codes hands-on (1 day)
 - Evening talks and side program
 
-Invited speakers:
+## Invited speakers:
 
 - _available soon_
 
-Organizing committee:
+## Organizing committee:
 
 - Nils Vu (formerly Fischer) <nils.vu@aei.mpg.de>
 - Elias Most
