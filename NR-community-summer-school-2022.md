@@ -1,4 +1,4 @@
-We are planning to host a one-week summer school + workshop for PhD students and junior postdocs in numerical relativity this summer at ICERM / Brown University. We expect to have ~20 stipends for in-person participation available, and plan to make the sessions available to stream for the wider NR community as well.
+We are planning to host a one-week summer school + workshop for PhD students and junior postdocs in numerical relativity this summer at ICERM / Brown University. We expect to have at least ~20 stipends for in-person participation available, and plan to make the sessions available to stream for the wider NR community as well.
 
 - Dates: **Aug 8--12, 2022** (core program), plus a few days before/after (for free collaborative work)
 - Location: **ICERM / Brown University**, Providence, Rhode Island, US
