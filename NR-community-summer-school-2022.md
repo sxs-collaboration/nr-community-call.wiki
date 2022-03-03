@@ -4,7 +4,7 @@ We are planning to host a one-week summer school + workshop for PhD students and
 - Location: **ICERM / Brown University**, Providence, Rhode Island, US
 - Application for stipends: _available soon_
 
-## Preliminary program:
+## Preliminary program
 
 - Intro to NR (1 day)
 - Advanced NR (1 day)
@@ -14,11 +14,11 @@ We are planning to host a one-week summer school + workshop for PhD students and
 - Hackathon (1.5 days)
 - Evening talks, side program, NR community codes hands-on
 
-## Invited speakers:
+## Invited speakers
 
 - _available soon_
 
-## Organizing committee:
+## Organizing committee
 
 - Nils Vu (formerly Fischer) <nils.vu@aei.mpg.de>
 - Elias Most
