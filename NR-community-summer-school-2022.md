@@ -20,8 +20,8 @@ We are planning to host a one-week summer school + workshop for PhD students and
 
 ## Organizing committee
 
-- Nils Vu (formerly Fischer) <nils.vu@aei.mpg.de>
-- Elias Most
+- Nils Vu (formerly Fischer) (nils.vu@aei.mpg.de)
+- Elias Most (emost@princeton.edu)
 - Thomas Helfer
 - Scott Field
 - Leo Stein
