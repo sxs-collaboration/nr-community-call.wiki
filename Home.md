@@ -38,7 +38,7 @@ For questions, please contact one of the organizers:
 | Mar 7, 2022           | Boris Daszuta (FSU Jena / GR-Athena++) | Lorena Magaña Zertuche (Ole Miss / SXS) |
 | Apr 4, 2022           | Justin Ripley (DAMTP / gh3d2m)      | Sergi Navarro (UT Austin)           |
 | May 2, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
-| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | [Reserve this slot][1]              |
+| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)              |
 | Jul 11, 2022           | [Reserve this slot][1]  | [Reserve this slot][1] 
 |
 
