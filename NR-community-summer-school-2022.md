@@ -27,7 +27,7 @@ We are planning to host a one-week summer school + workshop for PhD students and
 
 - Nils Vu (formerly Fischer) (nils.vu@aei.mpg.de)
 - Elias Most (emost@princeton.edu)
-- Thomas Helfer
+- Thomas Helfer (thelfer1@jhu.edu)
 - Scott Field
 - Leo Stein
 - Helvi Witek
