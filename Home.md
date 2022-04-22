@@ -37,9 +37,10 @@ For questions, please contact one of the organizers:
 | Feb 7, 2022           | Erik Schnetter (Perimeter / Spack)  | Tousif Islam (UMass Dartmouth / SXS) |
 | Mar 7, 2022           | Boris Daszuta (FSU Jena / GR-Athena++) | Lorena Magaña Zertuche (Ole Miss / SXS) |
 | Apr 4, 2022           | Justin Ripley (DAMTP / gh3d2m)      | Sergi Navarro (UT Austin)           |
-| May 2, 2022           | Anna Ijjas (NYU)              | Stephan Rosswog (Stockholm)              |
-| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)              |
-| Jul 11, 2022           | David Neilsen (BYU/Dendro-GR)  | [Reserve this slot][1] 
+| May 2, 2022           | Anna Ijjas (NYU)                    | Stephan Rosswog (Stockholm)         |
+| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
+| Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | [Reserve this slot][1]              |
+| Aug 1, 2022           | [Reserve this slot][1].             | [Reserve this slot][1]              |
 
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
