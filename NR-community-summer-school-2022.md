@@ -9,13 +9,13 @@ We are planning to host a one-week summer school + workshop for PhD students and
 
 - Intro to NR (1 day)
 - Advanced NR (1 day)
-- Intro to relativistic hydrodynamics (1 day)
-- HPC / Computer architecture for numerical relativists (half day)
-- Waveforms (1 day)
+- Relativistic hydrodynamics (1 day)
+- Gravitational waves (1 day)
+- High-performance computing (half day)
 - Hackathon (1.5 days)
-- Evening talks, side program, NR community codes hands-on
+- Evening talks, side program, NR community codes hands-on sessions
 
-## Confirmed lecturers
+## Lecturers
 
 - Katy Clough (Queen Mary University of London)
 - Helvi Witek (University of Illinois)
