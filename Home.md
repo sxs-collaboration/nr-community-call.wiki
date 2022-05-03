@@ -40,7 +40,7 @@ For questions, please contact one of the organizers:
 | May 2, 2022           | Anna Ijjas (NYU)                    | Stephan Rosswog (Stockholm)         |
 | Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
 | Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | [Reserve this slot][1]              |
-| Aug 1, 2022           | [Reserve this slot][1].             | [Reserve this slot][1]              |
+| Aug 1, 2022           | Zipeng Wang (JHU / GRChombo)        | [Reserve this slot][1]              |
 
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
