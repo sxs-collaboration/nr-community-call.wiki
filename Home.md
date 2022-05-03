@@ -39,8 +39,8 @@ For questions, please contact one of the organizers:
 | Apr 4, 2022           | Justin Ripley (DAMTP / gh3d2m)      | Sergi Navarro (UT Austin)           |
 | May 2, 2022           | Anna Ijjas (NYU)                    | Stephan Rosswog (Stockholm)         |
 | Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
-| Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Manas Vishal (UMass Dartmouth / SXS)|
-| Aug 1, 2022           | Zipeng Wang (JHU / GRChombo)        | [Reserve this slot][1]              |
+| Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | [Reserve this slot][1]              |
+| Aug 1, 2022           | Zipeng Wang (JHU / GRChombo)        | Manas Vishal (UMass Dartmouth / SXS)|
 | Sep 5, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 | Oct 3, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 
