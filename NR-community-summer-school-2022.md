@@ -3,6 +3,8 @@ We are planning to host a one-week summer school + workshop for PhD students and
 - Dates: **Aug 8--12, 2022** (core program), plus a few days before/after (for free collaborative work)
 - Location: **ICERM / Brown University**, Providence, Rhode Island, US
 - More info and application: https://icerm.brown.edu/events/re-22-f20w1
+- Announcement poster: [PDF](https://github.com/sxs-collaboration/nr-community-call/files/8650560/NR.community.symmer.school.2022.announcement.pdf)
+
 
 ## Preliminary program
 
