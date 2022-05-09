@@ -2,8 +2,7 @@ We are planning to host a one-week summer school + workshop for PhD students and
 
 - Dates: **Aug 8--12, 2022** (core program), plus a few days before/after (for free collaborative work)
 - Location: **ICERM / Brown University**, Providence, Rhode Island, US
-- Preliminary website: https://icerm.brown.edu/events/re-22-f20w1
-- Application for stipends: _available soon_
+- More info and application: https://icerm.brown.edu/events/re-22-f20w1
 
 ## Preliminary program
 
