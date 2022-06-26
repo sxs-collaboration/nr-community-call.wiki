@@ -42,7 +42,7 @@ For questions, please contact one of the organizers:
 | Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
 | Aug 1, 2022           | [Reserve this slot][1]              | Manas Vishal (UMass Dartmouth / SXS)|
 | Sep 5, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
-| Oct 3, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | [Reserve this slot][1]              |
 
 
 
