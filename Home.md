@@ -41,9 +41,8 @@ For questions, please contact one of the organizers:
 | Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
 | Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
 | _Summer break_        |                                     |                                     |
-| Sep 5, 2022           | Georgios Doulis (Jena FSU)          | Manas Vishal (UMass Dartmouth / SXS) |
-| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | [Reserve this slot][1]              |
-| Nov 7, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS) |
+| Nov 7, 2022           | Georgios Doulis (Jena FSU)          | [Reserve this slot][1]              |
 | Dec 5, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
