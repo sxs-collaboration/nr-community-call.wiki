@@ -43,6 +43,6 @@ For questions, please contact one of the organizers:
 | _Summer break_        |                                     |                                     |
 | Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS) |
 | Nov 7, 2022           | Georgios Doulis (Jena FSU)          | [Reserve this slot][1]              |
-| Dec 5, 2022           | [Reserve this slot][1]              | [Reserve this slot][1]              |
+| Dec 5, 2022           | Alex Pandya (Princeton)             | [Reserve this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
