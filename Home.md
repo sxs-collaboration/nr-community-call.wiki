@@ -44,5 +44,11 @@ For questions, please contact one of the organizers:
 | Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS)|
 | Nov 7, 2022           | Georgios Doulis (Jena FSU)          | Thomas Helfer (JHU/GRChombo)        |
 | Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam )       |
+| _Holiday_             |                                     |                                     |
+| Feb 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Mar 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Apr 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| May 8, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Jun 5, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
