@@ -42,7 +42,7 @@ For questions, please contact one of the organizers:
 | Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
 | _Summer break_        |                                     |                                     |
 | Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS)|
-| Nov 7, 2022           | Georgios Doulis (Jena FSU)          | Thomas Helfer (JHU/GRChombo)        |
+| Nov 7, 2022           | <s>Georgios Doulis (Jena FSU)</s>          | Thomas Helfer (JHU/GRChombo)        |
 | Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam )       |
 | _Holiday_             |                                     |                                     |
 | Feb 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
