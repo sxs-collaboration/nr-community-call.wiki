@@ -45,7 +45,7 @@ For questions, please contact one of the organizers:
 | Nov 7, 2022           | Thomas Helfer (JHU / GRChombo)      | |
 | Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam / SXS)  |
 | _Holiday_             |                                     |                                     |
-| Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | [Request this slot][1]              |
+| Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | Shalabh Gautam (ICTS)               |
 | Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | [Request this slot][1]              |
 | Apr 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | May 8, 2023           | [Request this slot][1]              | [Request this slot][1]              |
