@@ -46,8 +46,8 @@ For questions, please contact one of the organizers:
 | Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam / SXS)  |
 | _Holiday_             |                                     |                                     |
 | Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | Shalabh Gautam (ICTS)               |
-| Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | [Request this slot][1]              |
-| Apr 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | Tousif Islam (UMass Dartmouth / SXS) |
+| Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | [Request this slot][1]              |
 | May 8, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Jun 5, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 
