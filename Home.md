@@ -49,7 +49,7 @@ For questions, please contact one of the organizers:
 | Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | Tousif Islam (UMass Dartmouth / SXS) |
 | Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | Eleanor Hamilton (Zurich/ BAM)             |
 | May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)             |
-| Jun 5, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Jun 5, 2023           | Brandon Barker (MSU/Phoebus)              | [Request this slot][1]              |
 | Jul 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
