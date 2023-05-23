@@ -17,10 +17,8 @@ These are the rules for the talks:
 
 For questions, please contact one of the organizers:
 
-- Nils Vu (formerly Fischer) (nils.vu@aei.mpg.de)
+- Nils Vu (nilsvu@caltech.edu)
 - Elias Most (emost@princeton.edu)
-- Thomas Helfer (thomashelfer@live.de)
-- Maria (Masha) Okounkova (mokounkova@flatironinstitute.org)
 
 ## Schedule
 
