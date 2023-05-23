@@ -51,5 +51,10 @@ For questions, please contact one of the organizers:
 | May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)             |
 | Jun 5, 2023           | Brandon Barker (MSU/Phoebus)              | [Request this slot][1]              |
 | Jul 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Aug 7, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Oct 2, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Dec 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
