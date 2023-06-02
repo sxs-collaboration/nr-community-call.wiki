@@ -39,17 +39,16 @@ For questions, please contact one of the organizers:
 | Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
 | Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
 | _Summer break_        |                                     |                                     |
-| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS)|
+| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS) |
 | Nov 7, 2022           | Thomas Helfer (JHU / GRChombo)      | |
 | Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam / SXS)  |
 | _Holiday_             |                                     |                                     |
 | Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | Shalabh Gautam (ICTS)               |
 | Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | Tousif Islam (UMass Dartmouth / SXS) |
-| Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | Eleanor Hamilton (Zurich/ BAM)             |
-| May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)             |
-| Jun 5, 2023           | Brandon Barker (MSU/Phoebus)              | [Request this slot][1]              |
-| Jul 3, 2023           | [Request this slot][1]              | [Request this slot][1]              |
-| Aug 7, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | Eleanor Hamilton (Zurich/ BAM)      |
+| May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)               |
+| Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
+| _Summer break_        |                                     |                                     |
 | Sep 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Oct 2, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
