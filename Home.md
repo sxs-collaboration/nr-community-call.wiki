@@ -18,7 +18,7 @@ These are the rules for the talks:
 For questions, please contact one of the organizers:
 
 - Nils Vu (nilsvu@caltech.edu)
-- Elias Most (emost@princeton.edu)
+- Elias Most (emost@caltech.edu)
 
 ## Schedule
 
