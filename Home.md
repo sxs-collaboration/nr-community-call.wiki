@@ -49,7 +49,7 @@ For questions, please contact one of the organizers:
 | May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)               |
 | Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
 | _Summer break_        |                                     |                                     |
-| Sep 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 11, 2023          | [Request this slot][1]              | [Request this slot][1]              |
 | Oct 2, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Dec 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
