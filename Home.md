@@ -24,34 +24,35 @@ For questions, please contact one of the organizers:
 
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
-| Jun 7, 2021           | Harald Pfeiffer (AEI / SXS)         | Aviral Prakash (PSU / WhiskyTHC)    |
-| Jul 5, 2021           | Thomas Helfer (JHU / GRChombo)      | Miguel Gracia (UT Austin / Maya)    |
-| Aug 2, 2021           | James Healy (RIT / LazEv)           | Elias Most (Princeton / FIL)        |
-| Sep 13, 2021          | Keefe Mitman (Caltech / SXS)        | Micaela Oertel (Meudon / CompOSE)   |
-| Oct 4, 2021           | Erik Schnetter (Perimeter / ETK)    | Giuseppe Ficarra (King's College London / Canuda ETK) |
-| Nov 1, 2021           | Vivek Chaurasia (Stockholm / BAM)   | Alireza Rashti (FAU / Elliptica)    |
-| Dec 6, 2021           | Patrick Cheong (CUHK / Gmunu)       | Peter Hammond (Southampton / ETK)   |
-| _Holiday_             |                                     |                                     |
-| Feb 7, 2022           | Erik Schnetter (Perimeter / Spack)  | Tousif Islam (UMass Dartmouth / SXS) |
-| Mar 7, 2022           | Boris Daszuta (FSU Jena / GR-Athena++) | Lorena Magaña Zertuche (Ole Miss / SXS) |
-| Apr 4, 2022           | Justin Ripley (DAMTP / gh3d2m)      | Sergi Navarro (UT Austin)           |
-| May 2, 2022           | Anna Ijjas (NYU)                    | Stephan Rosswog (Stockholm)         |
-| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
-| Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
-| _Summer break_        |                                     |                                     |
-| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS) |
-| Nov 7, 2022           | Thomas Helfer (JHU / GRChombo)      | |
-| Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam / SXS)  |
-| _Holiday_             |                                     |                                     |
-| Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | Shalabh Gautam (ICTS)               |
-| Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | Tousif Islam (UMass Dartmouth / SXS) |
-| Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | Eleanor Hamilton (Zurich/ BAM)      |
-| May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)               |
-| Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
-| _Summer break_        |                                     |                                     |
-| Sep 11, 2023          | [Request this slot][1]              | [Request this slot][1]              |
-| Oct 2, 2023           | [Request this slot][1]              | [Request this slot][1]              |
-| Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Dec 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Oct 2, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 11, 2023          | [Request this slot][1]              | [Request this slot][1]              |
+| _Summer break_        |                                     |                                     |
+| Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
+| May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)               |
+| Apr 3, 2023           | Isaac Legred (Caltech / SXS)        | Eleanor Hamilton (Zurich/ BAM)      |
+| Mar 6, 2023           | Francesco Zappa (FSU Jena / WhiskyTHC) | Tousif Islam (UMass Dartmouth / SXS) |
+| Feb 6, 2023           | Alex Vano-Vinuales (CENTRA Lisbon)  | Shalabh Gautam (ICTS)               |
+| _Holiday_             |                                     |                                     |
+| Dec 5, 2022           | Alex Pandya (Princeton)             | Nikolas Wittek (AEI Potsdam / SXS)  |
+| Nov 7, 2022           | Thomas Helfer (JHU / GRChombo)      | |
+| Oct 3, 2022           | Samuel Tootle (Goethe Uni)          | Manas Vishal (UMass Dartmouth / SXS) |
+| _Summer break_        |                                     |                                     |
+| Jul 11, 2022          | David Neilsen (BYU/Dendro-GR)       | Zipeng Wang (JHU / GRChombo)        |
+| Jun 6, 2022           | Zachariah Etienne (U Idaho / NRPy+) | Philip Chang (UWM / MANGA)          |
+| May 2, 2022           | Anna Ijjas (NYU)                    | Stephan Rosswog (Stockholm)         |
+| Apr 4, 2022           | Justin Ripley (DAMTP / gh3d2m)      | Sergi Navarro (UT Austin)           |
+| Mar 7, 2022           | Boris Daszuta (FSU Jena / GR-Athena++) | Lorena Magaña Zertuche (Ole Miss / SXS) |
+| Feb 7, 2022           | Erik Schnetter (Perimeter / Spack)  | Tousif Islam (UMass Dartmouth / SXS) |
+| _Holiday_             |                                     |                                     |
+| Dec 6, 2021           | Patrick Cheong (CUHK / Gmunu)       | Peter Hammond (Southampton / ETK)   |
+| Nov 1, 2021           | Vivek Chaurasia (Stockholm / BAM)   | Alireza Rashti (FAU / Elliptica)    |
+| Oct 4, 2021           | Erik Schnetter (Perimeter / ETK)    | Giuseppe Ficarra (King's College London / Canuda ETK) |
+| Sep 13, 2021          | Keefe Mitman (Caltech / SXS)        | Micaela Oertel (Meudon / CompOSE)   |
+| Aug 2, 2021           | James Healy (RIT / LazEv)           | Elias Most (Princeton / FIL)        |
+| Jul 5, 2021           | Thomas Helfer (JHU / GRChombo)      | Miguel Gracia (UT Austin / Maya)    |
+| Jun 7, 2021           | Harald Pfeiffer (AEI / SXS)         | Aviral Prakash (PSU / WhiskyTHC)    |
+
 
 [1]: https://docs.google.com/forms/d/e/1FAIpQLSfoCnnCJve7J7Jzrpdlqw7nAbwWS_iuX_evuTiajI-m9nstKA/viewform?usp=sf_link
