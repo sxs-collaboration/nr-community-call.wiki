@@ -26,7 +26,7 @@ For questions, please contact one of the organizers:
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Dec 4, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
-| Oct 2, 2023           | Maitraya Bhattacharyya (PennState / WhiskyTHC) | [Request this slot][1]              |
+| Oct 2, 2023           | Maitraya Bhattacharyya (PennState / AthenaK) | [Request this slot][1]              |
 | Sep 11, 2023          | Sam Dunham (Vanderbilt / UTK)       | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
