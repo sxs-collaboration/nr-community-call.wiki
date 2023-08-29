@@ -28,7 +28,7 @@ For questions, please contact one of the organizers:
 | Feb 5, 2023           | [Request this slot][1]              | [Request this slot][1]              |
 | _Holiday_             |                                     |                                     |
 | Dec 4, 2023           | Patrick Cheong (UNH / Gmunu)        | [Request this slot][1]              |
-| Nov 6, 2023           | [Request this slot][1]              | [Request this slot][1]              |
+| Nov 6, 2023           | Swapnil Shankar (Amsterdam / GRaM-X) | [Request this slot][1]              |
 | Oct 2, 2023           | Sam Dunham (Vanderbilt / UTK)       | Maitraya Bhattacharyya (PennState / AthenaK) |
 | Sep 11, 2023          | Deborah Ferguson (UT Austin / UIUC) | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
