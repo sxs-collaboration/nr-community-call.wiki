@@ -28,9 +28,9 @@ For questions, please contact one of the organizers:
 | Feb 5, 2024           | [Request this slot][1]              | [Request this slot][1]              |
 | _Holiday_             |                                     |                                     |
 | Dec 4, 2023           | Patrick Cheong (UNH / Gmunu)        | Harry Ho-Yin NG (GU Frankfurt / Gmunu) |
-| Nov 6, 2023           | Swapnil Shankar (Amsterdam / GRaM-X) | [Request this slot][1]              |
+| Nov 6, 2023           | Swapnil Shankar (Amsterdam / GRaM-X) | Hengrui Zhu (Princeton)            |
 | Oct 2, 2023           | Sam Dunham (Vanderbilt / UTK)       | Maitraya Bhattacharyya (PennState / AthenaK) |
-| Sep 11, 2023          | Deborah Ferguson (UT Austin / UIUC) | [Request this slot][1]              |
+| Sep 11, 2023          | Deborah Ferguson (UT Austin / UIUC) | Jaime Redondo Yuste (NBI)           |
 | _Summer break_        |                                     |                                     |
 | Jun 5, 2023           | Brandon Barker (MSU / Phoebus)      | Carlo Musolino (GU Frankfurt)       |
 | May 8, 2023           | Wolfgang Tichy (FAU / Nmesh)        | Haris Markakis (QMUL)               |
