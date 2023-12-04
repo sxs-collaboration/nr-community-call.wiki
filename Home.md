@@ -25,7 +25,7 @@ For questions, please contact one of the organizers:
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Mar 4, 2024           | Chloe Richards (UIUC / ETK / Canuda) | [Request this slot][1]              |
-| Feb 5, 2024           | Xiaoyi Xie (AEI Potsdam / JET)      | [Request this slot][1]              |
+| Feb 5, 2024           | Xiaoyi Xie (AEI Potsdam / JET)      | William Cook (FSU Jena / GR-Athena++) |
 | _Holiday_             |                                     |                                     |
 | Dec 4, 2023           | Patrick Cheong (UNH / Gmunu)        | Harry Ho-Yin NG (GU Frankfurt / Gmunu) |
 | Nov 6, 2023           | Swapnil Shankar (Amsterdam / GRaM-X) | Hengrui Zhu (Princeton)            |
