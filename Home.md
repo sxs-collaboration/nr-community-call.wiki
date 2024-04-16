@@ -25,7 +25,7 @@ For questions, please contact one of the organizers:
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Jul 1, 2024           | [Request this slot][1]              | [Request this slot][1]              |
-| Jun 3, 2024           | [Request this slot][1]              | [Request this slot][1]              |
+| Jun 3, 2024           | Krinio Marouda (IST Lisbon / bamps) | [Request this slot][1]              |
 | May 6, 2024           | [Request this slot][1]              | [Request this slot][1]              |
 | _APS meeting_         |                                     |                                     |
 | Mar 4, 2024           | Chloe Richards (UIUC / ETK / Canuda) | Manuel R. Izquierdo (UIB / MHDuet) |
