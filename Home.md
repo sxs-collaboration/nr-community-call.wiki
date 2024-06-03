@@ -27,7 +27,7 @@ For questions, please contact one of the organizers:
 | Dec 2, 2024           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 4, 2024           | [Request this slot][1]              | [Request this slot][1]              |
 | Oct 7, 2024           | [Request this slot][1]              | [Request this slot][1]              |
-| Sep 9, 2024           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 9, 2024           | Shut Xin (Stanford/FIL)             | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jun 3, 2024           | Krinio Marouda (IST Lisbon / bamps) | Tia Martineau (UNH/ SXS)              |
 | May 6, 2024           | Yoonsoo Kim (Caltech / SpECTRE)     | Jacob Fields (PennState / AthenaK)              |
