@@ -25,9 +25,11 @@ For questions, please contact one of the organizers:
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Feb 3, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Feb 3, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Feb 3, 2025           | William Black (BYU / Dendro)        | Jiaxi Wu (Caltech / FIL)            |
 | _Holiday_             |                                     |                                     |
 | Dec 2, 2024           | Oliver Long (AEI / SXS)             | Jay Kalinani (RIT / AsterX)         |
-| Nov 4, 2024           | Thomas Helfer (Stony Brooks)             | [Request this slot][1]              |
+| Nov 4, 2024           | Thomas Helfer (Stony Brooks)        | Christian Peterson (CENTRA Lisbon)  |
 | Oct 7, 2024           | Sean Ressler (CITA / Athena)        | Manas Vishal (UMass Dartmouth / FASTEST) |
 | Sep 9, 2024           | Peter James Nee (AEI / SpECTRE)     | Shuo Xin (Stanford / FIL)           |
 | _Summer break_        |                                     |                                     |
