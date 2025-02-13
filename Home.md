@@ -25,7 +25,7 @@ For questions, please contact one of the organizers:
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Apr 7, 2025           | [Request this slot][1]              | [Request this slot][1]              |
-| Mar 3, 2025           | Samuel Tootle (U Idaho / NRPyEllipticGPU) | [Request this slot][1]              |
+| Mar 3, 2025           | Samuel Tootle (U Idaho / NRPy+)     | [Request this slot][1]              |
 | Feb 3, 2025           | William Black (BYU / Dendro)        | Jiaxi Wu (Caltech / FIL)            |
 | _Holiday_             |                                     |                                     |
 | Dec 2, 2024           | Oliver Long (AEI / SXS)             | Jay Kalinani (RIT / AsterX)         |
