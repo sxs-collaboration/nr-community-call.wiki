@@ -26,7 +26,7 @@ For questions, please contact one of the organizers:
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Jun 2, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | May 5, 2025           | [Request this slot][1]              | [Request this slot][1]              |
-| Apr 7, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| _Conferences_         | [Request this slot][1]              | [Request this slot][1]              |
 | Mar 3, 2025           | Samuel Tootle (U Idaho / NRPy+)     | Ananya Adhikari (FAU / Nmesh)       |
 | Feb 3, 2025           | William Black (BYU / Dendro)        | Jiaxi Wu (Caltech / FIL)            |
 | _Holiday_             |                                     |                                     |
