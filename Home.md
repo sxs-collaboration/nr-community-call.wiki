@@ -24,6 +24,11 @@ For questions, please contact one of the organizers:
 
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
+| Dec 1, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Nov 3, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Oct 6, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 8, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| _Summer break_        |                                     |                                     |
 | Jun 2, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | May 5, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | _Conferences_         |                                     |                                     |
