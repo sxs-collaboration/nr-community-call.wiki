@@ -30,7 +30,7 @@ For questions, please contact one of the organizers:
 | Sep 8, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jun 2, 2025           | [Request this slot][1]              | [Request this slot][1]              |
-| May 5, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| May 5, 2025           | Jorge Expósito Patiño (CENTRA / bamps) | Philipp Mösta (U Amsterdam / GRAM-X) |
 | _Conferences_         |                                     |                                     |
 | Mar 3, 2025           | Samuel Tootle (U Idaho / NRPy+)     | Ananya Adhikari (FAU / Nmesh)       |
 | Feb 3, 2025           | William Black (BYU / Dendro)        | Jiaxi Wu (Caltech / FIL)            |
