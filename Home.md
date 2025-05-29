@@ -30,7 +30,7 @@ For questions, please contact one of the organizers:
 | Sep 8, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jul 7, 2025           | Carlos Lousto (RIT / LazEv)         | João Dinis Álvares (CENTRA)         |
-| Jun 9, 2025           | Lucas Timotheo Sanches (LSU / ETK)  | Keefe Mitman (Cornell / SXS)        |
+| Jun 9, 2025           | Lucas Timotheo Sanches (LSU / ETK)  | Mark Scheel (Caltech / SXS)        |
 | May 5, 2025           | Jorge Expósito Patiño (CENTRA / bamps) | Philipp Mösta (U Amsterdam / GRAM-X) |
 | _Conferences_         |                                     |                                     |
 | Mar 3, 2025           | Samuel Tootle (U Idaho / NRPy+)     | Ananya Adhikari (FAU / Nmesh)       |
