@@ -27,7 +27,7 @@ For questions, please contact one of the organizers:
 | Dec 1, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 3, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | Oct 6, 2025           | [Request this slot][1]              | [Request this slot][1]              |
-| Sep 8, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 8, 2025           | Himanshu Chaudhary (Caltech / SXS)  | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jul 7, 2025           | Carlos Lousto (RIT / LazEv)         | João Dinis Álvares (CENTRA)         |
 | Jun 9, 2025           | Lucas Timotheo Sanches (LSU / ETK)  | Mark Scheel (Caltech / SXS)        |
