@@ -26,11 +26,11 @@ For questions, please contact one of the organizers:
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Dec 1, 2025           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 3, 2025           | [Request this slot][1]              | [Request this slot][1]              |
-| Oct 6, 2025           | Felix Heinze (FSU Jena / BAM)       | [Request this slot][1]              |
+| Oct 6, 2025           | Felix Heinze (FSU Jena / BAM)       | Joan Fontbute (FSU Jena / GR-Athena++) |
 | Sep 8, 2025           | Himanshu Chaudhary (Caltech / SXS)  | Jamie Bamber (UIUC / GRChombo)      |
 | _Summer break_        |                                     |                                     |
 | Jul 7, 2025           | Carlos Lousto (RIT / LazEv)         | João Dinis Álvares (CENTRA)         |
-| Jun 9, 2025           | Lucas Timotheo Sanches (LSU / ETK)  | Mark Scheel (Caltech / SXS)        |
+| Jun 9, 2025           | Lucas Timotheo Sanches (LSU / ETK)  | Mark Scheel (Caltech / SXS)         |
 | May 5, 2025           | Jorge Expósito Patiño (CENTRA / bamps) | Philipp Mösta (U Amsterdam / GRAM-X) |
 | _Conferences_         |                                     |                                     |
 | Mar 3, 2025           | Samuel Tootle (U Idaho / NRPy+)     | Ananya Adhikari (FAU / Nmesh)       |
