@@ -24,7 +24,7 @@ For questions, please contact one of the organizers:
 
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
-| Dec 1, 2025           | [Request this slot][1]              | [Request this slot][1]              |
+| Dec 1, 2025           | Dongze Sun (Caltech/SXS)             |   Luciano Combi (Perimeter)           |
 | Nov 3, 2025           | Joan Fontbute (FSU Jena / GR-Athena++) | Peter James Nee (AEI Potsdam / SXS) |
 | Oct 6, 2025           | Felix Heinze (FSU Jena / BAM)       | Kenta Kiuchi (AEI Potsdam)          |
 | Sep 8, 2025           | Himanshu Chaudhary (Caltech / SXS)  | Jamie Bamber (UIUC / GRChombo)      |
