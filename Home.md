@@ -24,7 +24,7 @@ For questions, please contact one of the organizers:
 
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
-| Feb 2, 2026 | | |
+| Feb 2, 2026           | Eric Schnetter (Perimeter / ETK)    | |
 | Dec 1, 2025           | Dongze Sun (Caltech/SXS)             |   Luciano Combi (Perimeter)           |
 | Nov 3, 2025           | Joan Fontbute (FSU Jena / GR-Athena++) | Peter James Nee (AEI Potsdam / SXS) |
 | Oct 6, 2025           | Felix Heinze (FSU Jena / BAM)       | Kenta Kiuchi (AEI Potsdam)          |
