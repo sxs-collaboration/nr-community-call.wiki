@@ -31,6 +31,7 @@ For questions, please contact one of the organizers:
 | Apr 6, 2026           | Ivan Markin (U Potsdam / BAM)       | [Request this slot][1]              |
 | Mar 2, 2026           | Tousif Islam (KITP / UCSB)             | [Request this slot][1]              |
 | Feb 2, 2026           | Eric Schnetter (Perimeter / ETK)    | [Request this slot][1]              |
+| _Holiday_             |                                     |                                     |
 | Dec 1, 2025           | Dongze Sun (Caltech/SXS)            |   Luciano Combi (Perimeter)         |
 | Nov 3, 2025           | Joan Fontbute (FSU Jena / GR-Athena++) | Peter James Nee (AEI Potsdam / SXS) |
 | Oct 6, 2025           | Felix Heinze (FSU Jena / BAM)       | Kenta Kiuchi (AEI Potsdam)          |
