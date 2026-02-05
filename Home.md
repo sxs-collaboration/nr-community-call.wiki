@@ -27,9 +27,9 @@ For questions, please contact one of the organizers:
 | _Summer break_        |                                     |                                     |
 | Jul 6, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Jun 1, 2026           | [Request this slot][1]              | [Request this slot][1]              |
-| May 4, 2026           | Guillermo Lara (AEI / SXS)             | [Request this slot][1]              |
+| May 4, 2026           | Guillermo Lara (AEI / SXS)          | [Request this slot][1]              |
 | Apr 6, 2026           | Ivan Markin (U Potsdam / BAM)       | [Request this slot][1]              |
-| Mar 2, 2026           | Tousif Islam (KITP / UCSB)             | [Request this slot][1]              |
+| Mar 2, 2026           | Tousif Islam (KITP / UCSB)          | Anuraag Reddy (ICTS)                |
 | Feb 2, 2026           | Eric Schnetter (Perimeter / ETK)    | -              |
 | _Holiday_             |                                     |                                     |
 | Dec 1, 2025           | Dongze Sun (Caltech/SXS)            |   Luciano Combi (Perimeter)         |
