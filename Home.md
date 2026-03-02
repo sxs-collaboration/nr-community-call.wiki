@@ -28,7 +28,7 @@ For questions, please contact one of the organizers:
 | Jul 6, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Jun 1, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | May 4, 2026           | Guillermo Lara (AEI / SXS)          | [Request this slot][1]              |
-| Apr 6, 2026           | Ivan Markin (U Potsdam / BAM)       | [Request this slot][1]              |
+| Apr 6, 2026           | Ivan Markin (U Potsdam / BAM)       | Som Dev Bishoyi (UMass Dartmouth)   |
 | Mar 2, 2026           | Tousif Islam (KITP / UCSB)          | Anuraag Reddy (ICTS)                |
 | Feb 2, 2026           | Eric Schnetter (Perimeter / ETK)    | -              |
 | _Holiday_             |                                     |                                     |
