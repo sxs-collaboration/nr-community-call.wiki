@@ -30,7 +30,7 @@ For questions, please contact one of the organizers:
 | Sep 14, 2026          | [Request this slot][1]              | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jul 6, 2026           | [Request this slot][1]              | [Request this slot][1]              |
-| Jun 1, 2026           | [Request this slot][1]              | [Request this slot][1]              |
+| Jun 8, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | May 4, 2026           | Guillermo Lara (AEI / SXS)          | Ivan Markin (U Potsdam / BAM)       |
 | Apr 6, 2026           | Som Dev Bishoyi (UMass Dartmouth)   | -   |
 | Mar 2, 2026           | Tousif Islam (KITP / UCSB)          | Anuraag Reddy (ICTS)                |
