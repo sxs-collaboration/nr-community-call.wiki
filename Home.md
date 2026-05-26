@@ -27,7 +27,7 @@ For questions, please contact one of the organizers:
 | Dec 7, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 2, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Oct 5, 2026           | [Request this slot][1]              | [Request this slot][1]              |
-| Sep 14, 2026          | [Request this slot][1]              | [Request this slot][1]              |
+| Sep 14, 2026          | Himanshu Chaudhary (Caltech / SXS)  | [Request this slot][1]              |
 | _Summer break_        |                                     |                                     |
 | Jul 6, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Jun 8, 2026           | [Request this slot][1]              | [Request this slot][1]              |
