@@ -26,10 +26,9 @@ For questions, please contact one of the organizers:
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Dec 7, 2026           | [Request this slot][1]              | [Request this slot][1]              |
 | Nov 2, 2026           | [Request this slot][1]              | [Request this slot][1]              |
-| Oct 5, 2026           | Fatemeh Hossein Nouri (INFN Milano-Bicocca / Spritz) | [Request this slot][1]              |
+| Oct 5, 2026           | Fatemeh Hossein Nouri (INFN Milano-Bicocca / Spritz) | Stamatis Vretinaris (IMAPP Radboud & AEI) |
 | Sep 14, 2026          | Himanshu Chaudhary (Caltech / SXS)  | Jesse Buffaloe (UTK / Thornado)     |
 | _Summer break_        |                                     |                                     |
-| Jul 6, 2026           | Stamatis Vretinaris (IMAPP Radboud & AEI) | -  |
 | Jun 8, 2026           | Hengrui Zhu (Princeton)             | Jiaxi Wu (Caltech / SXS & AthenaK)  |
 | May 4, 2026           | Guillermo Lara (AEI / SXS)          | Ivan Markin (U Potsdam / BAM)       |
 | Apr 6, 2026           | Som Dev Bishoyi (UMass Dartmouth)   | -   |
