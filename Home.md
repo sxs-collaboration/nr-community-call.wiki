@@ -25,7 +25,7 @@ For questions, please contact one of the organizers:
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
 | Dec 7, 2026           | [Request this slot][1]              | [Request this slot][1]              |
-| Nov 2, 2026           | [Request this slot][1]              | [Request this slot][1]              |
+| Nov 2, 2026           | Arthur Offermans (KU Leuven/Gmunu)  | [Request this slot][1]              |
 | Oct 5, 2026           | Fatemeh Hossein Nouri (INFN Milano-Bicocca / Spritz) | Stamatis Vretinaris (IMAPP Radboud & AEI) |
 | Sep 14, 2026          | Himanshu Chaudhary (Caltech / SXS)  | Jesse Buffaloe (UTK / Thornado)     |
 | _Summer break_        |                                     |                                     |
