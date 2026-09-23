@@ -24,8 +24,10 @@ For questions, please contact one of the organizers:
 
 | Date                  | First speaker                       | Second speaker                      |
 | --------------------- | ----------------------------------- | ----------------------------------- |
-| Dec 7, 2026           | Fatemeh Hossein Nouri (INFN Milano-Bicocca / Spritz)              | [Request this slot][1]              |
-| Nov 2, 2026           | [Request this slot][1] | Miquel Miravet-Tenés (València / IllinoisGRMHD) |
+| Mar 1, 2027           | [Request this slot][1]              | [Request this slot][1]              |
+| Feb 1, 2027           | [Request this slot][1]              | [Request this slot][1]              |
+| Dec 7, 2026           | Fatemeh Hossein Nouri (INFN Milano-Bicocca / Spritz) | [Request this slot][1]              |
+| Nov 2, 2026           | Miquel Miravet-Tenés (València / IllinoisGRMHD) | [Request this slot][1] |
 | Oct 5, 2026           | Arthur Offermans (KU Leuven/Gmunu)  | Stamatis Vretinaris (IMAPP Radboud & AEI) |
 | Sep 14, 2026          | Jesse Buffaloe (UTK / Thornado)     | Himanshu Chaudhary (Caltech / SXS)   |
 | _Summer break_        |                                     |                                     |
